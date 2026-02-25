@@ -1,0 +1,125 @@
+ body {
+      margin: 0;
+      font-family: 'Courier New', Courier, monospace;
+      background: linear-gradient(to bottom, #a9d1e4, #778be9);
+      color: #333;
+      overflow-x: hidden;
+    }
+    header, section {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 2rem;
+    }
+    .anivesario {
+      font-size: 2rem;
+      color: #1c4472;
+      margin-bottom: 0rem;
+      text-align: left;
+      font-weight: bold;
+      align-self: flex-start;
+      margin-top: 0;
+      
+    }
+    .audio {
+      width: 200px;
+      height: 30px;
+      position: fixed;
+      bottom: 10px;
+      left: 10px;
+      border-radius: 10px;
+      padding: 5px;
+      opacity: 0.8;
+    }
+    
+    h1, h2 {
+      margin-bottom: 1rem;
+      font-size: 3.0rem;
+    }
+    
+    .typing-effect {
+      overflow: hidden;
+      white-space: nowrap;
+      border-right: 3px solid #071d2c;
+      animation: typing 4s steps(40) forwards, blink 1.0s step-end infinite alternate;
+      width: 0;
+    }
+    
+    @keyframes typing {
+      from { width: 0 }
+      to { width: 100% }
+    }
+    
+    @keyframes blink {
+      50% { border-color: transparent }
+    }
+    button {
+      padding: 10px 20px;
+      border: none;
+      background: #f38ec6;
+      color: white;
+      font-size: 1.5rem;
+      border-radius: 15px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #e784f0;
+    }
+   
+    
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+      width: 100%;
+      max-width: 800px;
+    }
+    .galeria img {
+      width: 100%;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    /* Quiz */
+    .quiz {
+      max-width: 500px;
+      background: #fff;
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    .resultado {
+      margin-top: 1rem;
+      font-weight: bold;
+    }
+    /* Mensagem final */
+    #final h2 {
+      font-size: 2rem;
+      animation: typing 4s steps(40) forwards;
+      white-space: nowrap;
+      overflow: hidden;
+      border-right: 3px solid #071d2c;
+    }
+    @keyframes typing {
+      from { width: 0; }
+      to { width: 100%; }
+    }
+    /* Corações caindo */
+    .heart {
+      position: fixed;
+      top: -10px;
+      color: #fa87fa;
+      font-size: 24px;
+      animation: fall linear forwards;
+    }
+    @keyframes fall {
+      to {
+        transform: translateY(100vh);
+        opacity: 0;
+      }
+    }
+
+  
+    

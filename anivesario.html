@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Dois anos de nós</title>
+  <link rel="stylesheet" href="anivesario.css">
+    </head>
+
+<body>
+
+  <header id="inicio">
+     <p class="anivesario"> :) </p>
+    <h1 class="typing-effect">dia dos namorados </h1>
+    <p class="typing-effect" style="animation-delay: 4s;">Feliz dia dos namorados ( escreva algo relacionado)
+  
+    <button onclick="document.getElementById('historia').scrollIntoView({behavior:'smooth'})">Começar</button>
+    <h5 class="typing-effect" style="animation-delay: 8s;"> ....</h5>
+    <audio class="audio" controls>
+        <source src="Só Nós Dois.mp3">
+    </audio>
+  </header>
+
+  <section id="historia">
+   
+    <h2>Nossa história </h2>
+    <p>Nossa história começou....</p>
+
+  </section> 
+  
+  <section id="quiz">
+    <h2>Quiz do amor 🎮</h2>
+    <div class="quiz">
+      <p>Onde nos conhecemos?</p>
+       <button onclick="responderQuiz(false)">No shopping</button>
+       <button onclick="responderQuiz(false)">Na rua</button>
+       <button onclick="responderQuiz(false)">Num show</button>
+       <button onclick="responderQuiz(false)">Na padaria</button>
+       <button onclick="responderQuiz(true)">No cinema</button>
+      <p class="resultado" id="respostaQuiz"></p>
+    </div>
+    <div class ="quiz">
+      <p>Qual é a nossa musica? </p>
+       <button onclick="responderQuiz(false)"> Amor de verdade - MC Kekel</button>
+       <button onclick="responderQuiz(true)"> Só nós dois - Tim Bernardes</button>
+       <button onclick="responderQuiz(false)"> Mulher feia - Seu Jorge </button>
+       <button onclick="responderQuiz(true)"> Petála - Djavan </button>
+      <p class="resultado" id="respostaQuiz2"></p>
+    </div>
+    <div class="quiz">
+      <p>Qual é o meu apelido para você? </p>
+       <button onclick="responderQuiz(true)"> Amor </button>
+       <button onclick="responderQuiz(true)"> Meu bem </button>
+       <button onclick="responderQuiz(true)"> .</button>
+       <button onclick="responderQuiz(true)"> .</button>
+       <button onclick="responderQuiz(true)"> .</button>
+      <p class="resultado" id="respostaQuiz3"></p>
+    </div>
+
+
+  </section>
+
+  
+  <section id="galeria">
+    <h2>Nossa galeria 📸</h2>
+    <div class="galeria">
+      <img src="27.jpeg" alt="Foto 1">
+      <img src="26.jpeg" alt="Foto 2">
+      <img src="26.jpeg" alt="Foto 3">
+      <img src="28.jpeg" alt="Foto 4">
+      <img src="28.jpeg" alt="Foto 5">
+      <img src="23.jpeg" alt="Foto 6">
+      <img src="29.jpeg" alt="Foto 7">
+      <img src="29.jpeg" alt="Foto 8">
+      <img src="27.jpeg" alt="Foto 1">
+      <img src="22.jpeg" alt="Foto 2">
+      
+    </div>
+  </section>
+
+  
+  <section id="final">
+    <h2 class="typing-effect" style="animation-delay: 10">Feliz dia dos namorados </h2>
+  </section>
+
+  <script>
+    function responderQuiz(correto) {
+      const resp = document.getElementById('respostaQuiz');
+      if(correto) {
+        resp.textContent = 'Você acertou! Nós nos conhecemos no..';
+        resp.style.color = 'blue';
+      } else {
+        resp.textContent = 'Nossa, como assim você errou? Tente novamente!';
+        resp.style.color = 'darkblue';
+      }
+    }
+     function responderQuiz(correto) {
+      const resp = document.getElementById('respostaQuiz2');
+      if(correto) {
+        resp.textContent = 'Você acertou! Temos várias músicas, mas "Só nós dois" do Tim Bernardes marcou nossa história!'; 
+        resp.style.color = 'yellow';
+      } else {
+        resp.textContent = 'Nossa, como assim você errou? Bobão! Tente novamente!';
+        resp.style.color = 'chocolate';
+      }
+    }
+     function responderQuiz(correto) {
+      const resp = document.getElementById('respostaQuiz3');
+      if(correto) {
+        resp.textContent = 'Você acertou';
+        resp.style.color = 'pink';
+      } else {
+        resp.textContent = 'você errou! Tente novamente!';
+        resp.style.color = 'violet';
+      }
+    }
+
+    function criarCoracao() {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.textContent = '❤';
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = (Math.random() * 3 + 2) + 's';
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 5000);
+    }
+    setInterval(criarCoracao, 500);
+
+
+
+  </script>
+</body>
+</html>
